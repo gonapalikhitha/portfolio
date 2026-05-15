@@ -1,16 +1,88 @@
-# React + Vite
+# Likhitha Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website built using React, Vite, JavaScript, HTML, and CSS.
 
-Currently, two official plugins are available:
+## About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I am a B.Tech 3rd year Computer Science student aspiring to become a Software Developer Engineer with interest in Cloud Computing and Full Stack Development.
 
-## React Compiler
+- CGPA: 9.08
+- Passionate about Web Development and Problem Solving
+- Interested in building responsive and modern web applications
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Framer Motion
+
+---
+
+## Skills
+
+- C
+- Java
+- Python
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Data Structures & Algorithms
+
+---
+
+## Projects
+
+### Automated OEE Calculator
+Industrial efficiency monitoring system for calculating:
+- Availability
+- Performance
+- Quality metrics
+
+GitHub:  
+https://github.com/gonapalikhitha/industrial-oee-monitoring-system
+
+---
+
+### Music Player
+Responsive music player application with:
+- Playlist functionality
+- Audio controls
+- Interactive UI
+
+GitHub:  
+https://github.com/gonapalikhitha/music-player
+
+Live Demo:  
+https://music-player-livid-beta.vercel.app
+
+---
+
+### Face Mask Detection
+Real-time face mask detection system using Python and Machine Learning.
+
+---
+
+## Features
+
+- Modern Responsive UI
+- Animated Sections
+- Project Showcase
+- Skills Section
+- Contact Section
+- Smooth Navigation
+- Mobile Responsive Design
+
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/gonapalikhitha/portfolio.git
